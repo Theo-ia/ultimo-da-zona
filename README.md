@@ -21,7 +21,7 @@ Funciona no celular (deita a tela pra jogar melhor 📱), no PC e com controle.
 - Armas míticas, secretas e até uma celestial
 - Moeda do jogo: **AuraCoins** 🪙 — ganha jogando, gasta na loja em personagens e skins
 - Casas que dá pra entrar, veículos, airdrop, granadas, dash e emotes
-- **Online de verdade com um amigo**: cria a sala dentro do jogo, manda o código pra ele e vocês caem juntos na ilha em dupla
+- **Online de verdade com um amigo**: cria a sala dentro do jogo, passa o código curtinho de 6 letras/números pra ele digitar e vocês caem juntos na ilha em dupla
 
 ## 🕹️ Controles
 
