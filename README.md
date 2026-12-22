@@ -17,9 +17,10 @@ Funciona no celular (deita a tela pra jogar melhor 📱), no PC e com controle.
 
 ## ✨ O que tem no jogo
 
-- 24 personagens com habilidades próprias, do Comum até raridades secretas 👀
+- 24 personagens com habilidades próprias, do Comum até raridades secretas 👀 — incluindo o novo **Viniccius13** de picareta rapidona e o **Jazzghost Ilimitado** no jegue
 - Armas míticas, secretas e até uma celestial
 - Moeda do jogo: **AuraCoins** 🪙 — ganha jogando, gasta na loja em personagens e skins
+- **GRÁFICO MÁXIMO** por padrão (dá pra baixar em Configurações se o celular sofrer), minimapa grandão fixo no canto e zona bem visível
 - Casas que dá pra entrar, veículos, airdrop, granadas, dash e emotes
 - **Online de verdade com um amigo**: cria a sala dentro do jogo, passa o código curtinho de 6 letras/números pra ele digitar e vocês caem juntos na ilha em dupla
 
